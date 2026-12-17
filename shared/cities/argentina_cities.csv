@@ -1,0 +1,85 @@
+city_id,city_name,province,lat,lon,elev_m,iram_zone,koppen,pop_category,capital,smn_station_id,notes
+AR001,Formosa,Formosa,-26.18,-58.18,61,I,Aw,large,provincial,,
+AR002,Resistencia,Chaco,-27.45,-58.98,52,I,Cfa,large,provincial,,
+AR003,Corrientes,Corrientes,-27.47,-58.84,62,I,Cfa,large,provincial,,
+AR004,Posadas,Misiones,-27.37,-55.90,125,I,Cfa,large,provincial,,
+AR005,Puerto Iguazú,Misiones,-25.60,-54.57,185,I,Af,small,,,
+AR006,Goya,Corrientes,-29.14,-59.27,68,I,Cfa,medium,,,
+AR007,Oberá,Misiones,-27.49,-55.12,474,I,Cfa,medium,,,
+AR008,Paso de los Libres,Corrientes,-29.71,-57.08,74,I,Cfa,small,,,
+AR009,San Miguel de Tucumán,Tucumán,-26.82,-65.22,465,II,Cfa,large,provincial,,
+AR010,Salta,Salta,-24.79,-65.41,1187,II,BSk,large,provincial,,Flores Larsen INENCO
+AR011,San Salvador de Jujuy,Jujuy,-24.19,-65.30,1259,II,BSk,large,provincial,,
+AR012,Santa Fe,Santa Fe,-31.63,-60.70,19,II,Cfa,large,provincial,,
+AR013,Paraná,Entre Ríos,-31.73,-60.53,78,II,Cfa,large,provincial,,
+AR014,Santiago del Estero,Santiago del Estero,-27.78,-64.27,199,II,BSh,large,provincial,,
+AR015,San Fernando del Valle de Catamarca,Catamarca,-28.47,-65.78,490,II,BSk,medium,provincial,,
+AR016,La Rioja,La Rioja,-29.41,-66.86,489,II,BWh,medium,provincial,,
+AR017,Tartagal,Salta,-22.52,-63.79,450,II,Aw,medium,,,
+AR018,Concepción,Tucumán,-27.34,-65.59,437,II,Cfa,medium,,,
+AR019,Concordia,Entre Ríos,-31.39,-58.02,38,II,Cfa,medium,,,
+AR020,Gualeguaychú,Entre Ríos,-33.01,-58.52,22,II,Cfa,medium,,,
+AR021,Reconquista,Santa Fe,-29.15,-59.65,52,II,Cfa,medium,,,
+AR022,Rafaela,Santa Fe,-31.25,-61.49,95,II,Cfa,medium,,,
+AR023,Metán,Salta,-25.50,-64.97,1050,II,BSk,small,,,
+AR024,Mendoza,Mendoza,-32.89,-68.85,762,IIIa,BWk,large,provincial,,INAHE depth zone
+AR025,Córdoba,Córdoba,-31.42,-64.18,434,IIIa,BSk,large,provincial,,
+AR026,Buenos Aires (CABA),Buenos Aires,-34.61,-58.38,25,IIIa,Cfa,megacity,national,,FL2022 reference city
+AR027,Rosario,Santa Fe,-32.95,-60.64,25,IIIa,Cfa,large,,,
+AR028,San Juan,San Juan,-31.54,-68.53,650,IIIa,BWk,large,provincial,,
+AR029,San Luis,San Luis,-33.30,-66.34,736,IIIa,BSk,large,provincial,,
+AR030,La Plata,Buenos Aires,-34.92,-57.95,20,IIIa,Cfa,large,provincial,,
+AR031,Mar del Plata,Buenos Aires,-38.00,-57.55,15,IIIa,Cfb,large,,,
+AR032,Río Cuarto,Córdoba,-33.12,-64.35,421,IIIa,BSk,medium,,,
+AR033,Villa Mercedes,San Luis,-33.67,-65.46,530,IIIa,BSk,medium,,,
+AR034,San Rafael,Mendoza,-34.62,-68.33,688,IIIa,BWk,medium,,,
+AR035,Godoy Cruz,Mendoza,-32.93,-68.84,827,IIIa,BWk,large,,,AMM Mendoza
+AR036,Guaymallén,Mendoza,-32.90,-68.78,756,IIIa,BWk,large,,,AMM Mendoza
+AR037,Las Heras,Mendoza,-32.85,-68.82,870,IIIa,BWk,medium,,,AMM Mendoza
+AR038,Luján de Cuyo,Mendoza,-33.05,-68.88,1007,IIIa,BWk,medium,,,
+AR039,Venado Tuerto,Santa Fe,-33.75,-61.97,138,IIIa,BSk,medium,,,
+AR040,Bell Ville,Córdoba,-32.63,-62.69,160,IIIa,BSk,medium,,,Filippín research area
+AR041,Villa María,Córdoba,-32.41,-63.24,235,IIIa,BSk,medium,,,
+AR042,San Francisco,Córdoba,-31.43,-62.08,122,IIIa,BSk,medium,,,
+AR043,Alta Gracia,Córdoba,-31.66,-64.43,580,IIIa,BSk,medium,,,
+AR044,Junín,Buenos Aires,-34.59,-60.95,81,IIIa,Cfa,medium,,,
+AR045,Tandil,Buenos Aires,-37.32,-59.13,187,IIIa,Cfb,medium,,,
+AR046,Azul,Buenos Aires,-36.78,-59.86,140,IIIa,Cfa,medium,,,
+AR047,Luján,Buenos Aires,-34.57,-59.11,28,IIIa,Cfa,medium,,,
+AR048,Zárate,Buenos Aires,-34.10,-59.03,15,IIIa,Cfa,medium,,,
+AR049,Pergamino,Buenos Aires,-33.89,-60.56,63,IIIa,Cfa,medium,,,
+AR050,Chilecito,La Rioja,-29.16,-67.50,1074,IIIa,BWk,small,,,arid high alt
+AR051,Santa Rosa,La Pampa,-36.62,-64.29,210,IIIb,BSk,large,provincial,,Filippín CONICET
+AR052,Bahía Blanca,Buenos Aires,-38.72,-62.27,20,IIIb,BSk,large,,,
+AR053,General Pico,La Pampa,-35.66,-63.76,145,IIIb,BSk,medium,,,
+AR054,Trenque Lauquen,Buenos Aires,-35.97,-62.73,101,IIIb,BSk,medium,,,
+AR055,Pehuajó,Buenos Aires,-35.85,-61.90,104,IIIb,BSk,medium,,,
+AR056,Tres Arroyos,Buenos Aires,-38.38,-60.28,120,IIIb,BSk,medium,,,
+AR057,Neuquén,Neuquén,-38.95,-68.06,271,IV,BSk,large,provincial,,
+AR058,Cipolletti,Río Negro,-38.94,-67.99,271,IV,BSk,large,,,Alto Valle
+AR059,General Roca,Río Negro,-39.03,-67.58,279,IV,BWk,medium,,,
+AR060,Viedma,Río Negro,-40.81,-62.99,10,IV,BSk,medium,provincial,,
+AR061,San Carlos de Bariloche,Río Negro,-41.13,-71.31,770,IV,Cfb,medium,,,
+AR062,Zapala,Neuquén,-38.90,-70.07,1001,IV,BSk,small,,,
+AR063,Cutral-Có,Neuquén,-38.93,-69.23,800,IV,BSk,small,,,
+AR064,Junín de los Andes,Neuquén,-39.94,-71.08,770,IV,Cfb,small,,,
+AR065,Chos Malal,Neuquén,-37.38,-70.27,908,IV,BSk,small,,,
+AR066,Allen,Río Negro,-39.01,-67.83,258,IV,BWk,medium,,,Alto Valle
+AR067,Comodoro Rivadavia,Chubut,-45.87,-67.50,46,V,BWk,large,,,
+AR068,Trelew,Chubut,-43.25,-65.31,39,V,BWk,medium,,,
+AR069,Puerto Madryn,Chubut,-42.77,-65.04,10,V,BWk,medium,,,
+AR070,Esquel,Chubut,-42.91,-71.32,796,V,BSk,small,,,
+AR071,Rawson,Chubut,-43.30,-65.10,5,V,BWk,small,provincial,,
+AR072,Río Gallegos,Santa Cruz,-51.62,-69.22,19,V,BSk,medium,provincial,,
+AR073,El Calafate,Santa Cruz,-50.34,-72.27,204,V,BWk,small,,,
+AR074,Ushuaia,Tierra del Fuego,-54.80,-68.30,14,V,ET,small,provincial,,southernmost
+AR075,Río Grande,Tierra del Fuego,-53.79,-67.70,20,V,ET,small,,,
+AR076,Santa Cruz,Santa Cruz,-50.01,-68.52,112,V,BWk,small,,,
+AR077,La Quiaca,Jujuy,-22.10,-65.60,3442,VI,ETH,small,,,Puna seca
+AR078,Abra Pampa,Jujuy,-22.72,-65.70,3484,VI,ETH,small,,,
+AR079,Humahuaca,Jujuy,-23.21,-65.35,2940,VI,BSk,small,,,Quebrada
+AR080,San Antonio de los Cobres,Salta,-23.77,-66.35,3775,VI,ETH,small,,,highest city
+AR081,Susques,Jujuy,-23.41,-66.37,3675,VI,ETH,small,,,Puna
+AR082,Tilcara,Jujuy,-23.58,-65.40,2461,VI,BSk,small,,,Quebrada
+AR083,Andalgalá,Catamarca,-27.60,-66.32,1130,VI,BWk,small,,,Puna baja
+AR084,Chepes,La Rioja,-31.35,-66.60,920,IIIa,BWk,small,,,arid transition

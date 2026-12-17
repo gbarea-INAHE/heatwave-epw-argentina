@@ -1,0 +1,6 @@
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+matplotlib==3.11.1
+pyarrow==24.0.0
+# Only for downloading ERA5 again (02b): see the imports of code/02b_download_era5_by_city.py

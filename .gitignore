@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.parquet
+*.epw
+*.zip
+.cdsapirc
+.env
+Paper1_HW_Dataset_Argentina/data/processed*/
+Paper1_HW_Dataset_Argentina/data/tmy_external/
+Paper1_HW_Dataset_Argentina/data/simulation/runs*/
+Paper1_HW_Dataset_Argentina/figures/

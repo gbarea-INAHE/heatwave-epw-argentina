@@ -1,0 +1,2035 @@
+
+Version,
+  25.2;                                   !- Version Identifier
+
+Timestep,
+  6;                                      !- Number of Timesteps per Hour
+
+LifeCycleCost:Parameters,
+  Life Cycle Cost Parameters,             !- Name
+  EndOfYear,                              !- Discounting Convention
+  ConstantDollar,                         !- Inflation Approach
+  0.03,                                   !- Real Discount Rate
+  ,                                       !- Nominal Discount Rate
+  ,                                       !- Inflation
+  ,                                       !- Base Date Month
+  2011,                                   !- Base Date Year
+  ,                                       !- Service Date Month
+  2011,                                   !- Service Date Year
+  25,                                     !- Length of Study Period in Years
+  ,                                       !- Tax rate
+  None;                                   !- Depreciation Method
+
+LifeCycleCost:UsePriceEscalation,
+  U.S. Avg  Commercial-Electricity,       !- Name
+  Electricity,                            !- Resource
+  2011,                                   !- Escalation Start Year
+  January,                                !- Escalation Start Month
+  0.9838,                                 !- Year Escalation 1
+  0.9730,                                 !- Year Escalation 2
+  0.9632,                                 !- Year Escalation 3
+  0.9611,                                 !- Year Escalation 4
+  0.9571,                                 !- Year Escalation 5
+  0.9553,                                 !- Year Escalation 6
+  0.9539,                                 !- Year Escalation 7
+  0.9521,                                 !- Year Escalation 8
+  0.9546,                                 !- Year Escalation 9
+  0.9550,                                 !- Year Escalation 10
+  0.9553,                                 !- Year Escalation 11
+  0.9564,                                 !- Year Escalation 12
+  0.9575,                                 !- Year Escalation 13
+  0.9596,                                 !- Year Escalation 14
+  0.9618,                                 !- Year Escalation 15
+  0.9614,                                 !- Year Escalation 16
+  0.9618,                                 !- Year Escalation 17
+  0.9618,                                 !- Year Escalation 18
+  0.9593,                                 !- Year Escalation 19
+  0.9589,                                 !- Year Escalation 20
+  0.9607,                                 !- Year Escalation 21
+  0.9625,                                 !- Year Escalation 22
+  0.9650,                                 !- Year Escalation 23
+  0.9708,                                 !- Year Escalation 24
+  0.9751,                                 !- Year Escalation 25
+  0.9762,                                 !- Year Escalation 26
+  0.9766,                                 !- Year Escalation 27
+  0.9766,                                 !- Year Escalation 28
+  0.9769,                                 !- Year Escalation 29
+  0.9773;                                 !- Year Escalation 30
+
+LifeCycleCost:UsePriceEscalation,
+  U.S. Avg  Commercial-Distillate Oil,    !- Name
+  FuelOilNo1,                             !- Resource
+  2011,                                   !- Escalation Start Year
+  January,                                !- Escalation Start Month
+  0.9714,                                 !- Year Escalation 1
+  0.9730,                                 !- Year Escalation 2
+  0.9942,                                 !- Year Escalation 3
+  1.0164,                                 !- Year Escalation 4
+  1.0541,                                 !- Year Escalation 5
+  1.0928,                                 !- Year Escalation 6
+  1.1267,                                 !- Year Escalation 7
+  1.1580,                                 !- Year Escalation 8
+  1.1792,                                 !- Year Escalation 9
+  1.1967,                                 !- Year Escalation 10
+  1.2200,                                 !- Year Escalation 11
+  1.2333,                                 !- Year Escalation 12
+  1.2566,                                 !- Year Escalation 13
+  1.2709,                                 !- Year Escalation 14
+  1.2826,                                 !- Year Escalation 15
+  1.2985,                                 !- Year Escalation 16
+  1.3102,                                 !- Year Escalation 17
+  1.3250,                                 !- Year Escalation 18
+  1.3261,                                 !- Year Escalation 19
+  1.3282,                                 !- Year Escalation 20
+  1.3324,                                 !- Year Escalation 21
+  1.3356,                                 !- Year Escalation 22
+  1.3431,                                 !- Year Escalation 23
+  1.3510,                                 !- Year Escalation 24
+  1.3568,                                 !- Year Escalation 25
+  1.3606,                                 !- Year Escalation 26
+  1.3637,                                 !- Year Escalation 27
+  1.3674,                                 !- Year Escalation 28
+  1.3706,                                 !- Year Escalation 29
+  1.3743;                                 !- Year Escalation 30
+
+LifeCycleCost:UsePriceEscalation,
+  U.S. Avg  Commercial-Residual Oil,      !- Name
+  FuelOilNo2,                             !- Resource
+  2011,                                   !- Escalation Start Year
+  January,                                !- Escalation Start Month
+  0.8469,                                 !- Year Escalation 1
+  0.8257,                                 !- Year Escalation 2
+  0.8681,                                 !- Year Escalation 3
+  0.8988,                                 !- Year Escalation 4
+  0.9289,                                 !- Year Escalation 5
+  0.9604,                                 !- Year Escalation 6
+  0.9897,                                 !- Year Escalation 7
+  1.0075,                                 !- Year Escalation 8
+  1.0314,                                 !- Year Escalation 9
+  1.0554,                                 !- Year Escalation 10
+  1.0861,                                 !- Year Escalation 11
+  1.1278,                                 !- Year Escalation 12
+  1.1497,                                 !- Year Escalation 13
+  1.1620,                                 !- Year Escalation 14
+  1.1743,                                 !- Year Escalation 15
+  1.1852,                                 !- Year Escalation 16
+  1.1948,                                 !- Year Escalation 17
+  1.2037,                                 !- Year Escalation 18
+  1.2071,                                 !- Year Escalation 19
+  1.2119,                                 !- Year Escalation 20
+  1.2139,                                 !- Year Escalation 21
+  1.2194,                                 !- Year Escalation 22
+  1.2276,                                 !- Year Escalation 23
+  1.2365,                                 !- Year Escalation 24
+  1.2420,                                 !- Year Escalation 25
+  1.2461,                                 !- Year Escalation 26
+  1.2509,                                 !- Year Escalation 27
+  1.2550,                                 !- Year Escalation 28
+  1.2591,                                 !- Year Escalation 29
+  1.2638;                                 !- Year Escalation 30
+
+LifeCycleCost:UsePriceEscalation,
+  U.S. Avg  Commercial-Natural gas,       !- Name
+  NaturalGas,                             !- Resource
+  2011,                                   !- Escalation Start Year
+  January,                                !- Escalation Start Month
+  0.9823,                                 !- Year Escalation 1
+  0.9557,                                 !- Year Escalation 2
+  0.9279,                                 !- Year Escalation 3
+  0.9257,                                 !- Year Escalation 4
+  0.9346,                                 !- Year Escalation 5
+  0.9412,                                 !- Year Escalation 6
+  0.9512,                                 !- Year Escalation 7
+  0.9645,                                 !- Year Escalation 8
+  0.9856,                                 !- Year Escalation 9
+  1.0067,                                 !- Year Escalation 10
+  1.0222,                                 !- Year Escalation 11
+  1.0410,                                 !- Year Escalation 12
+  1.0610,                                 !- Year Escalation 13
+  1.0787,                                 !- Year Escalation 14
+  1.0942,                                 !- Year Escalation 15
+  1.1098,                                 !- Year Escalation 16
+  1.1220,                                 !- Year Escalation 17
+  1.1308,                                 !- Year Escalation 18
+  1.1386,                                 !- Year Escalation 19
+  1.1486,                                 !- Year Escalation 20
+  1.1619,                                 !- Year Escalation 21
+  1.1763,                                 !- Year Escalation 22
+  1.1918,                                 !- Year Escalation 23
+  1.2118,                                 !- Year Escalation 24
+  1.2284,                                 !- Year Escalation 25
+  1.2439,                                 !- Year Escalation 26
+  1.2605,                                 !- Year Escalation 27
+  1.2772,                                 !- Year Escalation 28
+  1.2938,                                 !- Year Escalation 29
+  1.3115;                                 !- Year Escalation 30
+
+LifeCycleCost:UsePriceEscalation,
+  U.S. Avg  Commercial-Coal,              !- Name
+  Coal,                                   !- Resource
+  2011,                                   !- Escalation Start Year
+  January,                                !- Escalation Start Month
+  0.9970,                                 !- Year Escalation 1
+  1.0089,                                 !- Year Escalation 2
+  1.0089,                                 !- Year Escalation 3
+  0.9941,                                 !- Year Escalation 4
+  0.9941,                                 !- Year Escalation 5
+  1.0000,                                 !- Year Escalation 6
+  1.0030,                                 !- Year Escalation 7
+  1.0059,                                 !- Year Escalation 8
+  1.0089,                                 !- Year Escalation 9
+  1.0119,                                 !- Year Escalation 10
+  1.0148,                                 !- Year Escalation 11
+  1.0178,                                 !- Year Escalation 12
+  1.0208,                                 !- Year Escalation 13
+  1.0267,                                 !- Year Escalation 14
+  1.0297,                                 !- Year Escalation 15
+  1.0356,                                 !- Year Escalation 16
+  1.0415,                                 !- Year Escalation 17
+  1.0534,                                 !- Year Escalation 18
+  1.0564,                                 !- Year Escalation 19
+  1.0593,                                 !- Year Escalation 20
+  1.0653,                                 !- Year Escalation 21
+  1.0712,                                 !- Year Escalation 22
+  1.0742,                                 !- Year Escalation 23
+  1.0801,                                 !- Year Escalation 24
+  1.0831,                                 !- Year Escalation 25
+  1.0831,                                 !- Year Escalation 26
+  1.0861,                                 !- Year Escalation 27
+  1.0890,                                 !- Year Escalation 28
+  1.0920,                                 !- Year Escalation 29
+  1.0950;                                 !- Year Escalation 30
+
+Building,
+  Building 1,                             !- Name
+  26.58,                                  !- North Axis {deg}
+  ,                                       !- Terrain
+  ,                                       !- Loads Convergence Tolerance Value {W}
+  ,                                       !- Temperature Convergence Tolerance Value {deltaC}
+  FullInteriorAndExteriorWithReflections, !- Solar Distribution
+  ,                                       !- Maximum Number of Warmup Days
+  ;                                       !- Minimum Number of Warmup Days
+
+Shading:Building:Detailed,
+  Shading Surface 5,                      !- Name
+  ,                                       !- Transmittance Schedule Name
+  ,                                       !- Number of Vertices
+  12.95, 8.81, 2.6,                       !- X,Y,Z Vertex 1 {m}
+  12.95, 8.81, 0,                         !- X,Y,Z Vertex 2 {m}
+  -6.81, 8.81, 0,                         !- X,Y,Z Vertex 3 {m}
+  -6.81, 8.81, 2.6;                       !- X,Y,Z Vertex 4 {m}
+
+Zone,
+  Bano,                                   !- Name
+  -0,                                     !- Direction of Relative North {deg}
+  3.05,                                   !- X Origin {m}
+  0,                                      !- Y Origin {m}
+  0,                                      !- Z Origin {m}
+  ,                                       !- Type
+  1,                                      !- Multiplier
+  ,                                       !- Ceiling Height {m}
+  ,                                       !- Volume {m3}
+  ,                                       !- Floor Area {m2}
+  ,                                       !- Zone Inside Convection Algorithm
+  ,                                       !- Zone Outside Convection Algorithm
+  Yes;                                    !- Part of Total Floor Area
+
+Space,
+  Space 2,                                !- Name
+  Bano,                                   !- Zone Name
+  ,                                       !- Ceiling Height {m}
+  ,                                       !- Volume {m3}
+  ,                                       !- Floor Area {m2}
+  Diurno;                                 !- Space Type
+
+SpaceList,
+  Diurno,                                 !- Name
+  Space 2,                                !- Space Name 1
+  Space 3;                                !- Space Name 2
+
+ZoneInfiltration:DesignFlowRate,
+  Infiltraciones d2,                      !- Name
+  Diurno,                                 !- Zone or ZoneList or Space or SpaceList Name
+  0 Infiltacion D,                        !- Schedule Name
+  AirChanges/Hour,                        !- Design Flow Rate Calculation Method
+  ,                                       !- Design Flow Rate {m3/s}
+  ,                                       !- Flow Rate per Floor Area {m3/s-m2}
+  ,                                       !- Flow Rate per Exterior Surface Area {m3/s-m2}
+  2,                                      !- Air Changes per Hour {1/hr}
+  ,                                       !- Constant Term Coefficient
+  ,                                       !- Temperature Term Coefficient
+  ,                                       !- Velocity Term Coefficient
+  ,                                       !- Velocity Squared Term Coefficient
+  Outdoor;                                !- Density Basis
+
+BuildingSurface:Detailed,
+  Surface 10,                             !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Bano,                                   !- Zone Name
+  Space 2,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  1.44382283906452e-15, -1.55, 2.8,       !- X,Y,Z Vertex 1 {m}
+  1.44382283906452e-15, -1.55, 0,         !- X,Y,Z Vertex 2 {m}
+  2.65, -1.55, 0,                         !- X,Y,Z Vertex 3 {m}
+  2.65, -1.55, 2.8;                       !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 11,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Bano,                                   !- Zone Name
+  Space 2,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 2,                              !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  2.65, 1, 2.8,                           !- X,Y,Z Vertex 1 {m}
+  2.65, 1, 0,                             !- X,Y,Z Vertex 2 {m}
+  0.500000000000001, 1, 0,                !- X,Y,Z Vertex 3 {m}
+  0.500000000000001, 1, 2.8;              !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 12,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Bano,                                   !- Zone Name
+  Space 2,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 3,                              !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  0.500000000000001, 1, 2.8,              !- X,Y,Z Vertex 1 {m}
+  0.500000000000001, 1, 0,                !- X,Y,Z Vertex 2 {m}
+  0.500000000000001, 0, 0,                !- X,Y,Z Vertex 3 {m}
+  0.500000000000001, 0, 2.8;              !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 13,                             !- Name
+  Roof,                                   !- Surface Type
+  0 Techo,                                !- Construction Name
+  Bano,                                   !- Zone Name
+  Space 2,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  2.65, -1.55, 2.8,                       !- X,Y,Z Vertex 1 {m}
+  2.65, 0, 2.8,                           !- X,Y,Z Vertex 2 {m}
+  1.44382283906452e-15, 0, 2.8,           !- X,Y,Z Vertex 3 {m}
+  1.44382283906452e-15, -1.55, 2.8;       !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 14,                             !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Bano,                                   !- Zone Name
+  Space 2,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  1.44382283906452e-15, 0, 2.8,           !- X,Y,Z Vertex 1 {m}
+  1.44382283906452e-15, 0, 0,             !- X,Y,Z Vertex 2 {m}
+  1.44382283906452e-15, -1.55, 0,         !- X,Y,Z Vertex 3 {m}
+  1.44382283906452e-15, -1.55, 2.8;       !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 5,                          !- Name
+  Window,                                 !- Surface Type
+  0 Vidrio DVH 6mm,                       !- Construction Name
+  Surface 14,                             !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  0, -0.25, 2.35,                         !- X,Y,Z Vertex 1 {m}
+  0, -0.25, 1.85,                         !- X,Y,Z Vertex 2 {m}
+  0, -0.95, 1.85,                         !- X,Y,Z Vertex 3 {m}
+  0, -0.95, 2.35;                         !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 15,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Bano,                                   !- Zone Name
+  Space 2,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 27,                             !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  0.500000000000001, 0, 2.8,              !- X,Y,Z Vertex 1 {m}
+  0.500000000000001, 0, 0,                !- X,Y,Z Vertex 2 {m}
+  1.44382283906452e-15, 0, 0,             !- X,Y,Z Vertex 3 {m}
+  1.44382283906452e-15, 0, 2.8;           !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 16,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Bano,                                   !- Zone Name
+  Space 2,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 22,                             !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  2.65, -1.55, 2.8,                       !- X,Y,Z Vertex 1 {m}
+  2.65, -1.55, 0,                         !- X,Y,Z Vertex 2 {m}
+  2.65, 1, 0,                             !- X,Y,Z Vertex 3 {m}
+  2.65, 1, 2.8;                           !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 36,                             !- Name
+  Ceiling,                                !- Surface Type
+  0 Cielorraso,                           !- Construction Name
+  Bano,                                   !- Zone Name
+  Space 2,                                !- Space Name
+  Adiabatic,                              !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  2.65, 0, 2.8,                           !- X,Y,Z Vertex 1 {m}
+  2.65, 1, 2.8,                           !- X,Y,Z Vertex 2 {m}
+  0.500000000000001, 1, 2.8,              !- X,Y,Z Vertex 3 {m}
+  0.500000000000001, 0, 2.8;              !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 9,                              !- Name
+  Floor,                                  !- Surface Type
+  0 Piso,                                 !- Construction Name
+  Bano,                                   !- Zone Name
+  Space 2,                                !- Space Name
+  Ground,                                 !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  2.65, 1, 0,                             !- X,Y,Z Vertex 1 {m}
+  2.65, -1.55, 0,                         !- X,Y,Z Vertex 2 {m}
+  1.44382283906452e-15, -1.55, 0,         !- X,Y,Z Vertex 3 {m}
+  1.44382283906452e-15, 0, 0,             !- X,Y,Z Vertex 4 {m}
+  0.500000000000001, 0, 0,                !- X,Y,Z Vertex 5 {m}
+  0.500000000000001, 1, 0;                !- X,Y,Z Vertex 6 {m}
+
+Zone,
+  Cielorraso,                             !- Name
+  -0,                                     !- Direction of Relative North {deg}
+  9.95,                                   !- X Origin {m}
+  0,                                      !- Y Origin {m}
+  2.8,                                    !- Z Origin {m}
+  ,                                       !- Type
+  1,                                      !- Multiplier
+  ,                                       !- Ceiling Height {m}
+  ,                                       !- Volume {m3}
+  ,                                       !- Floor Area {m2}
+  ,                                       !- Zone Inside Convection Algorithm
+  ,                                       !- Zone Outside Convection Algorithm
+  Yes;                                    !- Part of Total Floor Area
+
+Space,
+  Space 4,                                !- Name
+  Cielorraso,                             !- Zone Name
+  ,                                       !- Ceiling Height {m}
+  ,                                       !- Volume {m3}
+  ;                                       !- Floor Area {m2}
+
+BuildingSurface:Detailed,
+  Surface 29,                             !- Name
+  Floor,                                  !- Surface Type
+  0 Cielorraso,                           !- Construction Name
+  Cielorraso,                             !- Zone Name
+  Space 4,                                !- Space Name
+  Adiabatic,                              !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  1.44382283906452e-15, 4.4, 0,           !- X,Y,Z Vertex 1 {m}
+  0, 0, 0,                                !- X,Y,Z Vertex 2 {m}
+  -4.25, 0, 0,                            !- X,Y,Z Vertex 3 {m}
+  -4.25, 1, 0,                            !- X,Y,Z Vertex 4 {m}
+  -3.55, 1, 0,                            !- X,Y,Z Vertex 5 {m}
+  -3.55, 4.4, 0;                          !- X,Y,Z Vertex 6 {m}
+
+BuildingSurface:Detailed,
+  Surface 30,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Ext Norte,                       !- Construction Name
+  Cielorraso,                             !- Zone Name
+  Space 4,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  1.44382283906452e-15, 4.4, 0.25,        !- X,Y,Z Vertex 1 {m}
+  1.44382283906452e-15, 4.4, 0,           !- X,Y,Z Vertex 2 {m}
+  -9.95, 4.4, 0,                          !- X,Y,Z Vertex 3 {m}
+  -9.95, 4.4, 0.25;                       !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 31,                             !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Cielorraso,                             !- Zone Name
+  Space 4,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  0, 0, 0.25,                             !- X,Y,Z Vertex 1 {m}
+  0, 0, 0,                                !- X,Y,Z Vertex 2 {m}
+  1.44382283906452e-15, 4.4, 0,           !- X,Y,Z Vertex 3 {m}
+  1.44382283906452e-15, 4.4, 0.25;        !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 32,                             !- Name
+  Roof,                                   !- Surface Type
+  0 Techo,                                !- Construction Name
+  Cielorraso,                             !- Zone Name
+  Space 4,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  0, 0, 0.25,                             !- X,Y,Z Vertex 1 {m}
+  1.44382283906452e-15, 4.4, 0.25,        !- X,Y,Z Vertex 2 {m}
+  -9.95, 4.4, 0.25,                       !- X,Y,Z Vertex 3 {m}
+  -9.95, 0, 0.25;                         !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 33,                             !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Cielorraso,                             !- Zone Name
+  Space 4,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  -9.95, 4.4, 0.25,                       !- X,Y,Z Vertex 1 {m}
+  -9.95, 4.4, 0,                          !- X,Y,Z Vertex 2 {m}
+  -9.95, 0, 0,                            !- X,Y,Z Vertex 3 {m}
+  -9.95, 0, 0.25;                         !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 34,                             !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Cielorraso,                             !- Zone Name
+  Space 4,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  -9.95, 0, 0.25,                         !- X,Y,Z Vertex 1 {m}
+  -9.95, 0, 0,                            !- X,Y,Z Vertex 2 {m}
+  0, 0, 0,                                !- X,Y,Z Vertex 3 {m}
+  0, 0, 0.25;                             !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 37,                             !- Name
+  Floor,                                  !- Surface Type
+  0 Cielorraso,                           !- Construction Name
+  Cielorraso,                             !- Zone Name
+  Space 4,                                !- Space Name
+  Adiabatic,                              !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  -3.55, 4.4, 0,                          !- X,Y,Z Vertex 1 {m}
+  -3.55, 1, 0,                            !- X,Y,Z Vertex 2 {m}
+  -6.4, 1, 0,                             !- X,Y,Z Vertex 3 {m}
+  -6.4, 0, 0,                             !- X,Y,Z Vertex 4 {m}
+  -9.95, 0, 0,                            !- X,Y,Z Vertex 5 {m}
+  -9.95, 4.4, 0;                          !- X,Y,Z Vertex 6 {m}
+
+BuildingSurface:Detailed,
+  Surface 38,                             !- Name
+  Floor,                                  !- Surface Type
+  0 Cielorraso,                           !- Construction Name
+  Cielorraso,                             !- Zone Name
+  Space 4,                                !- Space Name
+  Adiabatic,                              !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  -4.25, 1, 0,                            !- X,Y,Z Vertex 1 {m}
+  -4.25, 0, 0,                            !- X,Y,Z Vertex 2 {m}
+  -6.4, 0, 0,                             !- X,Y,Z Vertex 3 {m}
+  -6.4, 1, 0;                             !- X,Y,Z Vertex 4 {m}
+
+Zone,
+  Dormi,                                  !- Name
+  -0,                                     !- Direction of Relative North {deg}
+  0,                                      !- X Origin {m}
+  0,                                      !- Y Origin {m}
+  0,                                      !- Z Origin {m}
+  ,                                       !- Type
+  1,                                      !- Multiplier
+  ,                                       !- Ceiling Height {m}
+  ,                                       !- Volume {m3}
+  ,                                       !- Floor Area {m2}
+  ,                                       !- Zone Inside Convection Algorithm
+  ,                                       !- Zone Outside Convection Algorithm
+  Yes;                                    !- Part of Total Floor Area
+
+Space,
+  Space 1,                                !- Name
+  Dormi,                                  !- Zone Name
+  ,                                       !- Ceiling Height {m}
+  ,                                       !- Volume {m3}
+  ,                                       !- Floor Area {m2}
+  Nocturno;                               !- Space Type
+
+SpaceList,
+  Nocturno,                               !- Name
+  Space 1;                                !- Space Name 1
+
+ZoneInfiltration:DesignFlowRate,
+  Infiltraciones n2,                      !- Name
+  Nocturno,                               !- Zone or ZoneList or Space or SpaceList Name
+  0 Infiltacion N,                        !- Schedule Name
+  AirChanges/Hour,                        !- Design Flow Rate Calculation Method
+  ,                                       !- Design Flow Rate {m3/s}
+  ,                                       !- Flow Rate per Floor Area {m3/s-m2}
+  ,                                       !- Flow Rate per Exterior Surface Area {m3/s-m2}
+  2,                                      !- Air Changes per Hour {1/hr}
+  ,                                       !- Constant Term Coefficient
+  ,                                       !- Temperature Term Coefficient
+  ,                                       !- Velocity Term Coefficient
+  ,                                       !- Velocity Squared Term Coefficient
+  Outdoor;                                !- Density Basis
+
+Shading:Zone:Detailed,
+  Shading Surface 1,                      !- Name
+  Surface 8,                              !- Base Surface Name
+  ,                                       !- Transmittance Schedule Name
+  ,                                       !- Number of Vertices
+  0, 4.9, 2.6,                            !- X,Y,Z Vertex 1 {m}
+  0, 4.9, 0,                              !- X,Y,Z Vertex 2 {m}
+  0, 4.4, 0,                              !- X,Y,Z Vertex 3 {m}
+  0, 4.4, 2.6;                            !- X,Y,Z Vertex 4 {m}
+
+Shading:Zone:Detailed,
+  Shading Surface 2,                      !- Name
+  Surface 8,                              !- Base Surface Name
+  ,                                       !- Transmittance Schedule Name
+  ,                                       !- Number of Vertices
+  6.4, 4.4, 2.6,                          !- X,Y,Z Vertex 1 {m}
+  6.4, 4.9, 2.6,                          !- X,Y,Z Vertex 2 {m}
+  0, 4.9, 2.6,                            !- X,Y,Z Vertex 3 {m}
+  0, 4.4, 2.6;                            !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 1,                              !- Name
+  Floor,                                  !- Surface Type
+  0 Piso,                                 !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Ground,                                 !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  6.4, 4.4, 0,                            !- X,Y,Z Vertex 1 {m}
+  6.4, 1, 0,                              !- X,Y,Z Vertex 2 {m}
+  3.55, 1, 0,                             !- X,Y,Z Vertex 3 {m}
+  3.55, 0, 0,                             !- X,Y,Z Vertex 4 {m}
+  0, 0, 0,                                !- X,Y,Z Vertex 5 {m}
+  0, 4.4, 0;                              !- X,Y,Z Vertex 6 {m}
+
+BuildingSurface:Detailed,
+  Surface 2,                              !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 11,                             !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  3.55, 1, 2.8,                           !- X,Y,Z Vertex 1 {m}
+  3.55, 1, 0,                             !- X,Y,Z Vertex 2 {m}
+  5.7, 1, 0,                              !- X,Y,Z Vertex 3 {m}
+  5.7, 1, 2.8;                            !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 27,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 15,                             !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  3.05, 0, 2.8,                           !- X,Y,Z Vertex 1 {m}
+  3.05, 0, 0,                             !- X,Y,Z Vertex 2 {m}
+  3.55, 0, 0,                             !- X,Y,Z Vertex 3 {m}
+  3.55, 0, 2.8;                           !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 28,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 26,                             !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  5.7, 1, 2.8,                            !- X,Y,Z Vertex 1 {m}
+  5.7, 1, 0,                              !- X,Y,Z Vertex 2 {m}
+  6.4, 1, 0,                              !- X,Y,Z Vertex 3 {m}
+  6.4, 1, 2.8;                            !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 3,                              !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 12,                             !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  3.55, 0, 2.8,                           !- X,Y,Z Vertex 1 {m}
+  3.55, 0, 0,                             !- X,Y,Z Vertex 2 {m}
+  3.55, 1, 0,                             !- X,Y,Z Vertex 3 {m}
+  3.55, 1, 2.8;                           !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 4,                              !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 25,                             !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  6.4, 1, 2.8,                            !- X,Y,Z Vertex 1 {m}
+  6.4, 1, 0,                              !- X,Y,Z Vertex 2 {m}
+  6.4, 4.4, 0,                            !- X,Y,Z Vertex 3 {m}
+  6.4, 4.4, 2.8;                          !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 5,                              !- Name
+  Ceiling,                                !- Surface Type
+  0 Cielorraso,                           !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Adiabatic,                              !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  3.55, 0, 2.8,                           !- X,Y,Z Vertex 1 {m}
+  3.55, 1, 2.8,                           !- X,Y,Z Vertex 2 {m}
+  6.4, 1, 2.8,                            !- X,Y,Z Vertex 3 {m}
+  6.4, 4.4, 2.8,                          !- X,Y,Z Vertex 4 {m}
+  0, 4.4, 2.8,                            !- X,Y,Z Vertex 5 {m}
+  0, 0, 2.8;                              !- X,Y,Z Vertex 6 {m}
+
+BuildingSurface:Detailed,
+  Surface 6,                              !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  0, 0, 2.8,                              !- X,Y,Z Vertex 1 {m}
+  0, 0, 0,                                !- X,Y,Z Vertex 2 {m}
+  3.05, 0, 0,                             !- X,Y,Z Vertex 3 {m}
+  3.05, 0, 2.8;                           !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 4,                          !- Name
+  Window,                                 !- Surface Type
+  0 Vidrio DVH 6mm,                       !- Construction Name
+  Surface 6,                              !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  1.6, 0, 2.35,                           !- X,Y,Z Vertex 1 {m}
+  1.6, 0, 0.0499999999999999,             !- X,Y,Z Vertex 2 {m}
+  2.35, 0, 0.0499999999999999,            !- X,Y,Z Vertex 3 {m}
+  2.35, 0, 2.35;                          !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 7,                              !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Ext Norte,                       !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  6.4, 4.4, 2.8,                          !- X,Y,Z Vertex 1 {m}
+  6.4, 4.4, 0,                            !- X,Y,Z Vertex 2 {m}
+  0, 4.4, 0,                              !- X,Y,Z Vertex 3 {m}
+  0, 4.4, 2.8;                            !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 1,                          !- Name
+  Window,                                 !- Surface Type
+  0 Vidrio DVH 6mm,                       !- Construction Name
+  Surface 7,                              !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  2.35, 4.4, 2.35,                        !- X,Y,Z Vertex 1 {m}
+  2.35, 4.4, 0.05,                        !- X,Y,Z Vertex 2 {m}
+  1.6, 4.4, 0.05,                         !- X,Y,Z Vertex 3 {m}
+  1.6, 4.4, 2.35;                         !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 2,                          !- Name
+  Window,                                 !- Surface Type
+  0 Vidrio DVH 6mm,                       !- Construction Name
+  Surface 7,                              !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  4.35, 4.4, 2.35,                        !- X,Y,Z Vertex 1 {m}
+  4.35, 4.4, 0.05,                        !- X,Y,Z Vertex 2 {m}
+  3.6, 4.4, 0.05,                         !- X,Y,Z Vertex 3 {m}
+  3.6, 4.4, 2.35;                         !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 3,                          !- Name
+  Window,                                 !- Surface Type
+  0 Vidrio DVH 6mm,                       !- Construction Name
+  Surface 7,                              !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  5.95, 4.4, 2.35,                        !- X,Y,Z Vertex 1 {m}
+  5.95, 4.4, 0.0500000000000001,          !- X,Y,Z Vertex 2 {m}
+  5.2, 4.4, 0.0500000000000001,           !- X,Y,Z Vertex 3 {m}
+  5.2, 4.4, 2.35;                         !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 8,                              !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Dormi,                                  !- Zone Name
+  Space 1,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  0, 4.4, 2.8,                            !- X,Y,Z Vertex 1 {m}
+  0, 4.4, 0,                              !- X,Y,Z Vertex 2 {m}
+  0, 0, 0,                                !- X,Y,Z Vertex 3 {m}
+  0, 0, 2.8;                              !- X,Y,Z Vertex 4 {m}
+
+Zone,
+  Estar,                                  !- Name
+  -0,                                     !- Direction of Relative North {deg}
+  5.7,                                    !- X Origin {m}
+  1,                                      !- Y Origin {m}
+  0,                                      !- Z Origin {m}
+  ,                                       !- Type
+  1,                                      !- Multiplier
+  ,                                       !- Ceiling Height {m}
+  ,                                       !- Volume {m3}
+  ,                                       !- Floor Area {m2}
+  ,                                       !- Zone Inside Convection Algorithm
+  ,                                       !- Zone Outside Convection Algorithm
+  Yes;                                    !- Part of Total Floor Area
+
+Space,
+  Space 3,                                !- Name
+  Estar,                                  !- Zone Name
+  ,                                       !- Ceiling Height {m}
+  ,                                       !- Volume {m3}
+  ,                                       !- Floor Area {m2}
+  Diurno;                                 !- Space Type
+
+Shading:Zone:Detailed,
+  Shading Surface 3,                      !- Name
+  Surface 21,                             !- Base Surface Name
+  ,                                       !- Transmittance Schedule Name
+  ,                                       !- Number of Vertices
+  4.25, 3.4, 2.6,                         !- X,Y,Z Vertex 1 {m}
+  4.25, 3.9, 2.6,                         !- X,Y,Z Vertex 2 {m}
+  0.700000000000001, 3.9, 2.6,            !- X,Y,Z Vertex 3 {m}
+  0.700000000000001, 3.4, 2.6;            !- X,Y,Z Vertex 4 {m}
+
+Shading:Zone:Detailed,
+  Shading Surface 4,                      !- Name
+  Surface 21,                             !- Base Surface Name
+  ,                                       !- Transmittance Schedule Name
+  ,                                       !- Number of Vertices
+  4.25, 3.4, 2.6,                         !- X,Y,Z Vertex 1 {m}
+  4.25, 3.4, 1.00222326471362e-31,        !- X,Y,Z Vertex 2 {m}
+  4.25, 3.9, -1.00222326471362e-31,       !- X,Y,Z Vertex 3 {m}
+  4.25, 3.9, 2.6;                         !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 17,                             !- Name
+  Floor,                                  !- Surface Type
+  0 Piso,                                 !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Ground,                                 !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  4.25, 3.4, 0,                           !- X,Y,Z Vertex 1 {m}
+  4.25, -1, 0,                            !- X,Y,Z Vertex 2 {m}
+  3.15, -1, 0,                            !- X,Y,Z Vertex 3 {m}
+  3.15, -2.55, 0,                         !- X,Y,Z Vertex 4 {m}
+  7.21911419532262e-16, -2.55, 0,         !- X,Y,Z Vertex 5 {m}
+  7.21911419532262e-16, 7.21911419532262e-16, 0, !- X,Y,Z Vertex 6 {m}
+  0.7, 7.21911419532262e-16, 0,           !- X,Y,Z Vertex 7 {m}
+  0.7, 3.4, 0;                            !- X,Y,Z Vertex 8 {m}
+
+BuildingSurface:Detailed,
+  Surface 18,                             !- Name
+  Roof,                                   !- Surface Type
+  0 Techo,                                !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  3.15, -2.55, 2.8,                       !- X,Y,Z Vertex 1 {m}
+  3.15, -1, 2.8,                          !- X,Y,Z Vertex 2 {m}
+  7.21911419532262e-16, -1, 2.8,          !- X,Y,Z Vertex 3 {m}
+  7.21911419532262e-16, -2.55, 2.8;       !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 19,                             !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  3.15, -2.55, 2.8,                       !- X,Y,Z Vertex 1 {m}
+  3.15, -2.55, 0,                         !- X,Y,Z Vertex 2 {m}
+  3.15, -1, 0,                            !- X,Y,Z Vertex 3 {m}
+  3.15, -1, 2.8;                          !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 6,                          !- Name
+  Window,                                 !- Surface Type
+  0 Vidrio DVH 6mm,                       !- Construction Name
+  Surface 19,                             !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  3.15, -2.3, 1.55,                       !- X,Y,Z Vertex 1 {m}
+  3.15, -2.3, 1.05,                       !- X,Y,Z Vertex 2 {m}
+  3.15, -1.25, 1.05,                      !- X,Y,Z Vertex 3 {m}
+  3.15, -1.25, 1.55;                      !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 20,                             !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  3.15, -1, 2.8,                          !- X,Y,Z Vertex 1 {m}
+  3.15, -1, 0,                            !- X,Y,Z Vertex 2 {m}
+  4.25, -1, 0,                            !- X,Y,Z Vertex 3 {m}
+  4.25, -1, 2.8;                          !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 7,                          !- Name
+  Door,                                   !- Surface Type
+  0 Puerta Madera,                        !- Construction Name
+  Surface 20,                             !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  3.25, -1, 2.35,                         !- X,Y,Z Vertex 1 {m}
+  3.25, -1, 0,                            !- X,Y,Z Vertex 2 {m}
+  4.05, -1, 0,                            !- X,Y,Z Vertex 3 {m}
+  4.05, -1, 2.35;                         !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 21,                             !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  4.25, -1, 2.8,                          !- X,Y,Z Vertex 1 {m}
+  4.25, -1, 0,                            !- X,Y,Z Vertex 2 {m}
+  4.25, 3.4, 0,                           !- X,Y,Z Vertex 3 {m}
+  4.25, 3.4, 2.8;                         !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 8,                          !- Name
+  Window,                                 !- Surface Type
+  0 Vidrio DVH 6mm,                       !- Construction Name
+  Surface 21,                             !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  4.25, 7.21911419532262e-16, 2.35,       !- X,Y,Z Vertex 1 {m}
+  4.25, 7.21911419532262e-16, 0.0500000000000001, !- X,Y,Z Vertex 2 {m}
+  4.25, 0.400000000000001, 0.0500000000000001, !- X,Y,Z Vertex 3 {m}
+  4.25, 0.400000000000001, 2.35;          !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 22,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 16,                             !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  7.21911419532262e-16, 7.21911419532262e-16, 2.8, !- X,Y,Z Vertex 1 {m}
+  7.21911419532262e-16, 7.21911419532262e-16, 0, !- X,Y,Z Vertex 2 {m}
+  7.21911419532262e-16, -2.55, 0,         !- X,Y,Z Vertex 3 {m}
+  7.21911419532262e-16, -2.55, 2.8;       !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 23,                             !- Name
+  Wall,                                   !- Surface Type
+  00 Prot1.2 Muro Ext,                    !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  7.21911419532262e-16, -2.55, 2.8,       !- X,Y,Z Vertex 1 {m}
+  7.21911419532262e-16, -2.55, 0,         !- X,Y,Z Vertex 2 {m}
+  3.15, -2.55, 0,                         !- X,Y,Z Vertex 3 {m}
+  3.15, -2.55, 2.8;                       !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 24,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Ext Norte,                       !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Outdoors,                               !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  4.25, 3.4, 2.8,                         !- X,Y,Z Vertex 1 {m}
+  4.25, 3.4, 0,                           !- X,Y,Z Vertex 2 {m}
+  0.7, 3.4, 0,                            !- X,Y,Z Vertex 3 {m}
+  0.7, 3.4, 2.8;                          !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 10,                         !- Name
+  Window,                                 !- Surface Type
+  0 Vidrio DVH 6mm,                       !- Construction Name
+  Surface 24,                             !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  4.05, 3.4, 2.35,                        !- X,Y,Z Vertex 1 {m}
+  4.05, 3.4, 0.0500000000000001,          !- X,Y,Z Vertex 2 {m}
+  3.05, 3.4, 0.0500000000000001,          !- X,Y,Z Vertex 3 {m}
+  3.05, 3.4, 2.35;                        !- X,Y,Z Vertex 4 {m}
+
+FenestrationSurface:Detailed,
+  Sub Surface 9,                          !- Name
+  Window,                                 !- Surface Type
+  0 Vidrio DVH 6mm,                       !- Construction Name
+  Surface 24,                             !- Building Surface Name
+  ,                                       !- Outside Boundary Condition Object
+  ,                                       !- View Factor to Ground
+  ,                                       !- Frame and Divider Name
+  ,                                       !- Multiplier
+  ,                                       !- Number of Vertices
+  3, 3.4, 2.35,                           !- X,Y,Z Vertex 1 {m}
+  3, 3.4, 0.0500000000000001,             !- X,Y,Z Vertex 2 {m}
+  2.25, 3.4, 0.0500000000000001,          !- X,Y,Z Vertex 3 {m}
+  2.25, 3.4, 2.35;                        !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 25,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 4,                              !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  0.7, 3.4, 2.8,                          !- X,Y,Z Vertex 1 {m}
+  0.7, 3.4, 0,                            !- X,Y,Z Vertex 2 {m}
+  0.7, 7.21911419532262e-16, 0,           !- X,Y,Z Vertex 3 {m}
+  0.7, 7.21911419532262e-16, 2.8;         !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 26,                             !- Name
+  Wall,                                   !- Surface Type
+  0 Muro Interior,                        !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Surface,                                !- Outside Boundary Condition
+  Surface 28,                             !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  0.7, 7.21911419532262e-16, 2.8,         !- X,Y,Z Vertex 1 {m}
+  0.7, 7.21911419532262e-16, 0,           !- X,Y,Z Vertex 2 {m}
+  7.21911419532262e-16, 7.21911419532262e-16, 0, !- X,Y,Z Vertex 3 {m}
+  7.21911419532262e-16, 7.21911419532262e-16, 2.8; !- X,Y,Z Vertex 4 {m}
+
+BuildingSurface:Detailed,
+  Surface 35,                             !- Name
+  Ceiling,                                !- Surface Type
+  0 Cielorraso,                           !- Construction Name
+  Estar,                                  !- Zone Name
+  Space 3,                                !- Space Name
+  Adiabatic,                              !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
+  ,                                       !- View Factor to Ground
+  ,                                       !- Number of Vertices
+  4.25, -1, 2.8,                          !- X,Y,Z Vertex 1 {m}
+  4.25, 3.4, 2.8,                         !- X,Y,Z Vertex 2 {m}
+  0.7, 3.4, 2.8,                          !- X,Y,Z Vertex 3 {m}
+  0.7, 7.21911419532262e-16, 2.8,         !- X,Y,Z Vertex 4 {m}
+  7.21911419532262e-16, 7.21911419532262e-16, 2.8, !- X,Y,Z Vertex 5 {m}
+  7.21911419532262e-16, -1, 2.8;          !- X,Y,Z Vertex 6 {m}
+
+SimulationControl,
+  No,                                     !- Do Zone Sizing Calculation
+  No,                                     !- Do System Sizing Calculation
+  No,                                     !- Do Plant Sizing Calculation
+  No,                                     !- Run Simulation for Sizing Periods
+  Yes,                                    !- Run Simulation for Weather File Run Periods
+  ,                                       !- Do HVAC Sizing Simulation for Sizing Periods
+  ;                                       !- Maximum Number of HVAC Sizing Simulation Passes
+
+ConvergenceLimits,
+  1;                                      !- Minimum System Timestep {minutes}
+
+HeatBalanceAlgorithm,
+  ConductionTransferFunction,             !- Algorithm
+  200;                                    !- Surface Temperature Upper Limit {C}
+
+RunPeriod,
+  Run Period 1,                           !- Name
+  1,                                      !- Begin Month
+  1,                                      !- Begin Day of Month
+  2006,                                   !- Begin Year
+  12,                                     !- End Month
+  31,                                     !- End Day of Month
+  2006,                                   !- End Year
+  Sunday,                                 !- Day of Week for Start Day
+  No,                                     !- Use Weather File Holidays and Special Days
+  No,                                     !- Use Weather File Daylight Saving Period
+  No,                                     !- Apply Weekend Holiday Rule
+  Yes,                                    !- Use Weather File Rain Indicators
+  Yes;                                    !- Use Weather File Snow Indicators
+
+ShadowCalculation,
+  PolygonClipping,                        !- Shading Calculation Method
+  Periodic,                               !- Shading Calculation Update Frequency Method
+  20,                                     !- Shading Calculation Update Frequency
+  15000,                                  !- Maximum Figures in Shadow Overlap Calculations
+  SutherlandHodgman,                      !- Polygon Clipping Algorithm
+  512,                                    !- Pixel Counting Resolution
+  SimpleSkyDiffuseModeling,               !- Sky Diffuse Modeling Algorithm
+  No,                                     !- Output External Shading Calculation Results
+  No,                                     !- Disable Self-Shading Within Shading Zone Groups
+  No;                                     !- Disable Self-Shading From Shading Zone Groups to Other Zones
+
+SurfaceConvectionAlgorithm:Inside,
+  TARP;                                   !- Algorithm
+
+SurfaceConvectionAlgorithm:Outside,
+  DOE-2;                                  !- Algorithm
+
+Sizing:Parameters,
+  1.25,                                   !- Heating Sizing Factor
+  1.15;                                   !- Cooling Sizing Factor
+
+ZoneAirContaminantBalance,
+  No;                                     !- Carbon Dioxide Concentration
+
+ZoneAirHeatBalanceAlgorithm,
+  ThirdOrderBackwardDifference,           !- Algorithm
+  No,                                     !- Do Space Heat Balance for Sizing
+  No;                                     !- Do Space Heat Balance for Simulation
+
+ZoneCapacitanceMultiplier:ResearchSpecial,
+  Zone Capacitance Multiplier Research Special, !- Name
+  ,                                       !- Zone or ZoneList Name
+  ,                                       !- Temperature Capacity Multiplier
+  ,                                       !- Humidity Capacity Multiplier
+  ,                                       !- Carbon Dioxide Capacity Multiplier
+  ;                                       !- Generic Contaminant Capacity Multiplier
+
+GlobalGeometryRules,
+  UpperLeftCorner,                        !- Starting Vertex Position
+  Counterclockwise,                       !- Vertex Entry Direction
+  Relative,                               !- Coordinate System
+  Relative,                               !- Daylighting Reference Point Coordinate System
+  Relative;                               !- Rectangular Surface Coordinate System
+
+Material,
+  0 Carpeta 60mm,                         !- Name
+  MediumRough,                            !- Roughness
+  0.06,                                   !- Thickness {m}
+  1.2,                                    !- Conductivity {W/m-K}
+  1900,                                   !- Density {kg/m3}
+  1000,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.5,                                    !- Solar Absorptance
+  0.5;                                    !- Visible Absorptance
+
+Material,
+  0 Chapa Galvanizada,                    !- Name
+  Smooth,                                 !- Roughness
+  0.001,                                  !- Thickness {m}
+  45,                                     !- Conductivity {W/m-K}
+  7800,                                   !- Density {kg/m3}
+  500,                                    !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.15,                                   !- Solar Absorptance
+  0.15;                                   !- Visible Absorptance
+
+Material,
+  0 EPS 20mm Piso,                        !- Name
+  Smooth,                                 !- Roughness
+  0.02,                                   !- Thickness {m}
+  0.035,                                  !- Conductivity {W/m-K}
+  20,                                     !- Density {kg/m3}
+  1400,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.5,                                    !- Solar Absorptance
+  0.5;                                    !- Visible Absorptance
+
+Material,
+  0 EPS 30mm,                             !- Name
+  Smooth,                                 !- Roughness
+  0.03,                                   !- Thickness {m}
+  0.35,                                   !- Conductivity {W/m-K}
+  20,                                     !- Density {kg/m3}
+  1400,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.5,                                    !- Solar Absorptance
+  0.5;                                    !- Visible Absorptance
+
+Material,
+  0 Foil interior 1mm,                    !- Name
+  Smooth,                                 !- Roughness
+  0.001,                                  !- Thickness {m}
+  0.48,                                   !- Conductivity {W/m-K}
+  800,                                    !- Density {kg/m3}
+  1090,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.5,                                    !- Solar Absorptance
+  0.5;                                    !- Visible Absorptance
+
+Material,
+  0 Hormigon 15cm,                        !- Name
+  MediumRough,                            !- Roughness
+  0.15,                                   !- Thickness {m}
+  1.75,                                   !- Conductivity {W/m-K}
+  2400,                                   !- Density {kg/m3}
+  1100,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.8,                                    !- Solar Absorptance
+  0.8;                                    !- Visible Absorptance
+
+Material,
+  0 Hormigon 15cm Piso,                   !- Name
+  MediumRough,                            !- Roughness
+  0.15,                                   !- Thickness {m}
+  1.2,                                    !- Conductivity {W/m-K}
+  1800,                                   !- Density {kg/m3}
+  1100,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.8,                                    !- Solar Absorptance
+  0.8;                                    !- Visible Absorptance
+
+Material,
+  0 Lana Vidrio 50mm,                     !- Name
+  Smooth,                                 !- Roughness
+  0.05,                                   !- Thickness {m}
+  0.04,                                   !- Conductivity {W/m-K}
+  30,                                     !- Density {kg/m3}
+  1210,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.5,                                    !- Solar Absorptance
+  0.5;                                    !- Visible Absorptance
+
+Material,
+  0 OSB 11mm,                             !- Name
+  MediumSmooth,                           !- Roughness
+  0.011,                                  !- Thickness {m}
+  0.13,                                   !- Conductivity {W/m-K}
+  650,                                    !- Density {kg/m3}
+  1210,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.5,                                    !- Solar Absorptance
+  0.5;                                    !- Visible Absorptance
+
+Material,
+  0 Piso Ceramico,                        !- Name
+  MediumSmooth,                           !- Roughness
+  0.01,                                   !- Thickness {m}
+  1.05,                                   !- Conductivity {W/m-K}
+  2000,                                   !- Density {kg/m3}
+  840,                                    !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.5,                                    !- Solar Absorptance
+  0.5;                                    !- Visible Absorptance
+
+Material,
+  0 Placa Yeso 12.5mm,                    !- Name
+  Smooth,                                 !- Roughness
+  0.0125,                                 !- Thickness {m}
+  0.48,                                   !- Conductivity {W/m-K}
+  800,                                    !- Density {kg/m3}
+  1090,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.15,                                   !- Solar Absorptance
+  0.15;                                   !- Visible Absorptance
+
+Material,
+  0 Placa Yeso Doble 25mm,                !- Name
+  Smooth,                                 !- Roughness
+  0.025,                                  !- Thickness {m}
+  0.48,                                   !- Conductivity {W/m-K}
+  800,                                    !- Density {kg/m3}
+  1090,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.15,                                   !- Solar Absorptance
+  0.15;                                   !- Visible Absorptance
+
+Material,
+  0 Poliuretano 80mm,                     !- Name
+  Smooth,                                 !- Roughness
+  0.08,                                   !- Thickness {m}
+  0.02,                                   !- Conductivity {W/m-K}
+  30,                                     !- Density {kg/m3}
+  1000,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.5,                                    !- Solar Absorptance
+  0.5;                                    !- Visible Absorptance
+
+Material,
+  0 Puerta Madera Maciza,                 !- Name
+  Smooth,                                 !- Roughness
+  0.04,                                   !- Thickness {m}
+  0.14,                                   !- Conductivity {W/m-K}
+  608,                                    !- Density {kg/m3}
+  1630,                                   !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.15,                                   !- Solar Absorptance
+  0.15;                                   !- Visible Absorptance
+
+Material,
+  0 Revestimiento Plastico Exterior,      !- Name
+  Smooth,                                 !- Roughness
+  0.003,                                  !- Thickness {m}
+  0.45,                                   !- Conductivity {W/m-K}
+  1200,                                   !- Density {kg/m3}
+  1000,                                   !- Specific Heat {J/kg-K}
+  0.65,                                   !- Thermal Absorptance
+  0.15,                                   !- Solar Absorptance
+  0.15;                                   !- Visible Absorptance
+
+Material,
+  0 Tierra Piso,                          !- Name
+  Smooth,                                 !- Roughness
+  1,                                      !- Thickness {m}
+  0.87,                                   !- Conductivity {W/m-K}
+  2000,                                   !- Density {kg/m3}
+  840,                                    !- Specific Heat {J/kg-K}
+  0.9,                                    !- Thermal Absorptance
+  0.5,                                    !- Solar Absorptance
+  0.5;                                    !- Visible Absorptance
+
+Material:AirGap,
+  0 Camara Tabique,                       !- Name
+  0.3;                                    !- Thermal Resistance {m2-K/W}
+
+Material:NoMass,
+  0 Polietileno Barrera Vapor,            !- Name
+  Smooth,                                 !- Roughness
+  0.001,                                  !- Thermal Resistance {m2-K/W}
+  0.9,                                    !- Thermal Absorptance
+  0.7,                                    !- Solar Absorptance
+  0.7;                                    !- Visible Absorptance
+
+WindowMaterial:Blind,
+  Window Material Blind 1,                !- Name
+  Horizontal,                             !- Slat Orientation
+  0.025,                                  !- Slat Width {m}
+  0.01875,                                !- Slat Separation {m}
+  0.001,                                  !- Slat Thickness {m}
+  45,                                     !- Slat Angle {deg}
+  221,                                    !- Slat Conductivity {W/m-K}
+  0,                                      !- Slat Beam Solar Transmittance
+  0.5,                                    !- Front Side Slat Beam Solar Reflectance
+  0.5,                                    !- Back Side Slat Beam Solar Reflectance
+  0,                                      !- Slat Diffuse Solar Transmittance
+  0.5,                                    !- Front Side Slat Diffuse Solar Reflectance
+  0.5,                                    !- Back Side Slat Diffuse Solar Reflectance
+  0,                                      !- Slat Beam Visible Transmittance
+  0.5,                                    !- Front Side Slat Beam Visible Reflectance
+  0.5,                                    !- Back Side Slat Beam Visible Reflectance
+  0,                                      !- Slat Diffuse Visible Transmittance
+  0.5,                                    !- Front Side Slat Diffuse Visible Reflectance
+  0.5,                                    !- Back Side Slat Diffuse Visible Reflectance
+  0,                                      !- Slat Infrared Hemispherical Transmittance
+  0.9,                                    !- Front Side Slat Infrared Hemispherical Emissivity
+  0.9,                                    !- Back Side Slat Infrared Hemispherical Emissivity
+  0.05,                                   !- Blind to Glass Distance {m}
+  0.5,                                    !- Blind Top Opening Multiplier
+  0.5,                                    !- Blind Bottom Opening Multiplier
+  0.5,                                    !- Blind Left Side Opening Multiplier
+  0.5,                                    !- Blind Right Side Opening Multiplier
+  0,                                      !- Minimum Slat Angle {deg}
+  180;                                    !- Maximum Slat Angle {deg}
+
+WindowMaterial:Gas,
+  0 Camara Aire Vidrio,                   !- Name
+  Air,                                    !- Gas Type
+  0.012;                                  !- Thickness {m}
+
+WindowMaterial:Glazing,
+  0 Vidrio DVH 6mm,                       !- Name
+  SpectralAverage,                        !- Optical Data Type
+  ,                                       !- Window Glass Spectral Data Set Name
+  0.006,                                  !- Thickness {m}
+  0.5,                                    !- Solar Transmittance at Normal Incidence
+  0.071,                                  !- Front Side Solar Reflectance at Normal Incidence
+  0.071,                                  !- Back Side Solar Reflectance at Normal Incidence
+  0.881,                                  !- Visible Transmittance at Normal Incidence
+  0.08,                                   !- Front Side Visible Reflectance at Normal Incidence
+  0.08,                                   !- Back Side Visible Reflectance at Normal Incidence
+  0,                                      !- Infrared Transmittance at Normal Incidence
+  0.84,                                   !- Front Side Infrared Hemispherical Emissivity
+  0.84,                                   !- Back Side Infrared Hemispherical Emissivity
+  0.9,                                    !- Conductivity {W/m-K}
+  1,                                      !- Dirt Correction Factor for Solar and Visible Transmittance
+  No;                                     !- Solar Diffusing
+
+WindowProperty:FrameAndDivider,
+  Window Property Frame And Divider 1,    !- Name
+  0.05081016,                             !- Frame Width {m}
+  0.05081016,                             !- Frame Outside Projection {m}
+  0.05081016,                             !- Frame Inside Projection {m}
+  0,                                      !- Frame Conductance {W/m2-K}
+  1,                                      !- Ratio of Frame-Edge Glass Conductance to Center-Of-Glass Conductance
+  0.7,                                    !- Frame Solar Absorptance
+  0.7,                                    !- Frame Visible Absorptance
+  0.9,                                    !- Frame Thermal Hemispherical Emissivity
+  DividedLite,                            !- Divider Type
+  0,                                      !- Divider Width {m}
+  0,                                      !- Number of Horizontal Dividers
+  0,                                      !- Number of Vertical Dividers
+  0,                                      !- Divider Outside Projection {m}
+  0,                                      !- Divider Inside Projection {m}
+  0,                                      !- Divider Conductance {W/m2-K}
+  1,                                      !- Ratio of Divider-Edge Glass Conductance to Center-Of-Glass Conductance
+  0,                                      !- Divider Solar Absorptance
+  0,                                      !- Divider Visible Absorptance
+  0.9,                                    !- Divider Thermal Hemispherical Emissivity
+  0,                                      !- Outside Reveal Solar Absorptance
+  0,                                      !- Inside Sill Depth {m}
+  0,                                      !- Inside Sill Solar Absorptance
+  0,                                      !- Inside Reveal Depth {m}
+  0,                                      !- Inside Reveal Solar Absorptance
+  CurtainWall;                            !- NFRC Product Type for Assembly Calculations
+
+Construction,
+  0 Cielorraso,                           !- Name
+  0 Placa Yeso 12.5mm;                    !- Layer 1
+
+Construction,
+  0 Muro Ext Norte,                       !- Name
+  0 Revestimiento Plastico Exterior,      !- Layer 1
+  0 Hormigon 15cm;                        !- Layer 2
+
+Construction,
+  0 Muro Interior,                        !- Name
+  0 Placa Yeso 12.5mm,                    !- Layer 1
+  0 Camara Tabique,                       !- Layer 2
+  0 Placa Yeso 12.5mm;                    !- Layer 3
+
+Construction,
+  0 Piso,                                 !- Name
+  0 Tierra Piso,                          !- Layer 1
+  0 Polietileno Barrera Vapor,            !- Layer 2
+  0 EPS 20mm Piso,                        !- Layer 3
+  0 Hormigon 15cm Piso,                   !- Layer 4
+  0 Carpeta 60mm,                         !- Layer 5
+  0 Piso Ceramico;                        !- Layer 6
+
+Construction,
+  0 Puerta Madera,                        !- Name
+  0 Puerta Madera Maciza;                 !- Layer 1
+
+Construction,
+  0 Techo,                                !- Name
+  0 Chapa Galvanizada,                    !- Layer 1
+  0 Poliuretano 80mm,                     !- Layer 2
+  0 Foil interior 1mm;                    !- Layer 3
+
+Construction,
+  0 Vidrio DVH 6mm,                       !- Name
+  0 Vidrio DVH 6mm,                       !- Layer 1
+  0 Camara Aire Vidrio,                   !- Layer 2
+  0 Vidrio DVH 6mm;                       !- Layer 3
+
+Construction,
+  00 Prot1.2 Muro Ext,                    !- Name
+  0 Revestimiento Plastico Exterior,      !- Layer 1
+  0 EPS 30mm,                             !- Layer 2
+  0 OSB 11mm,                             !- Layer 3
+  0 Lana Vidrio 50mm,                     !- Layer 4
+  0 Placa Yeso Doble 25mm;                !- Layer 5
+
+Schedule:Constant,
+  Always On Discrete,                     !- Name
+  OnOff 1,                                !- Schedule Type Limits Name
+  1;                                      !- Hourly Value
+
+Schedule:Constant,
+  Always Off Discrete,                    !- Name
+  OnOff 2,                                !- Schedule Type Limits Name
+  0;                                      !- Hourly Value
+
+Schedule:Constant,
+  Always On Continuous,                   !- Name
+  Fractional 1,                           !- Schedule Type Limits Name
+  1;                                      !- Hourly Value
+
+ScheduleTypeLimits,
+  ActivityLevel,                          !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  activitylevel;                          !- Unit Type
+
+ScheduleTypeLimits,
+  ActivityLevel 12,                       !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  activitylevel;                          !- Unit Type
+
+ScheduleTypeLimits,
+  ActivityLevel 13,                       !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  activitylevel;                          !- Unit Type
+
+ScheduleTypeLimits,
+  ActivityLevel 5,                        !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  activitylevel;                          !- Unit Type
+
+ScheduleTypeLimits,
+  Always On Discrete Limits,              !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  1,                                      !- Upper Limit Value {BasedOnField A3}
+  Discrete,                               !- Numeric Type
+  availability;                           !- Unit Type
+
+ScheduleTypeLimits,
+  Capacity,                               !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  capacity;                               !- Unit Type
+
+ScheduleTypeLimits,
+  Any Number;                             !- Name
+
+ScheduleTypeLimits,
+  DeltaTemperature,                       !- Name
+  ,                                       !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  deltatemperature;                       !- Unit Type
+
+ScheduleTypeLimits,
+  Dimensionless,                          !- Name
+  ,                                       !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous;                             !- Numeric Type
+
+ScheduleTypeLimits,
+  Dimensionless 1,                        !- Name
+  -1,                                     !- Lower Limit Value {BasedOnField A3}
+  1,                                      !- Upper Limit Value {BasedOnField A3}
+  Continuous;                             !- Numeric Type
+
+ScheduleTypeLimits,
+  Dimensionless 2,                        !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous;                             !- Numeric Type
+
+ScheduleTypeLimits,
+  Dimensionless 3,                        !- Name
+  0.1,                                    !- Lower Limit Value {BasedOnField A3}
+  1000,                                   !- Upper Limit Value {BasedOnField A3}
+  Continuous;                             !- Numeric Type
+
+ScheduleTypeLimits,
+  Dimensionless 4,                        !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  1,                                      !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  dimensionless;                          !- Unit Type
+
+ScheduleTypeLimits,
+  Fraction,                               !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  1,                                      !- Upper Limit Value {BasedOnField A3}
+  CONTINUOUS;                             !- Numeric Type
+
+ScheduleTypeLimits,
+  Fractional,                             !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  1,                                      !- Upper Limit Value {BasedOnField A3}
+  Continuous;                             !- Numeric Type
+
+ScheduleTypeLimits,
+  Fractional 1,                           !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  1,                                      !- Upper Limit Value {BasedOnField A3}
+  Continuous;                             !- Numeric Type
+
+ScheduleTypeLimits,
+  Integer,                                !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Discrete;                               !- Numeric Type
+
+ScheduleTypeLimits,
+  Integer 1,                              !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  2,                                      !- Upper Limit Value {BasedOnField A3}
+  Discrete;                               !- Numeric Type
+
+ScheduleTypeLimits,
+  Integer 2,                              !- Name
+  1,                                      !- Lower Limit Value {BasedOnField A3}
+  2,                                      !- Upper Limit Value {BasedOnField A3}
+  Discrete;                               !- Numeric Type
+
+ScheduleTypeLimits,
+  OnOff,                                  !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  1,                                      !- Upper Limit Value {BasedOnField A3}
+  Discrete,                               !- Numeric Type
+  availability;                           !- Unit Type
+
+ScheduleTypeLimits,
+  OnOff 1,                                !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  1,                                      !- Upper Limit Value {BasedOnField A3}
+  Discrete,                               !- Numeric Type
+  availability;                           !- Unit Type
+
+ScheduleTypeLimits,
+  OnOff 2,                                !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  1,                                      !- Upper Limit Value {BasedOnField A3}
+  Discrete,                               !- Numeric Type
+  availability;                           !- Unit Type
+
+ScheduleTypeLimits,
+  Percent,                                !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  100,                                    !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  percent;                                !- Unit Type
+
+ScheduleTypeLimits,
+  Temperature,                            !- Name
+  ,                                       !- Lower Limit Value {BasedOnField A3}
+  0,                                      !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  temperature;                            !- Unit Type
+
+ScheduleTypeLimits,
+  Temperature 11,                         !- Name
+  ,                                       !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  temperature;                            !- Unit Type
+
+ScheduleTypeLimits,
+  Temperature 3,                          !- Name
+  ,                                       !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  temperature;                            !- Unit Type
+
+ScheduleTypeLimits,
+  Temperature 36,                         !- Name
+  ,                                       !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  temperature;                            !- Unit Type
+
+ScheduleTypeLimits,
+  Temperature 37,                         !- Name
+  ,                                       !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  temperature;                            !- Unit Type
+
+ScheduleTypeLimits,
+  Temperature 38,                         !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  temperature;                            !- Unit Type
+
+ScheduleTypeLimits,
+  Temperature 39,                         !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  100,                                    !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  temperature;                            !- Unit Type
+
+ScheduleTypeLimits,
+  Temperature 4,                          !- Name
+  ,                                       !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  temperature;                            !- Unit Type
+
+ScheduleTypeLimits,
+  Temperature 5,                          !- Name
+  ,                                       !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  temperature;                            !- Unit Type
+
+ScheduleTypeLimits,
+  Velocity,                               !- Name
+  0,                                      !- Lower Limit Value {BasedOnField A3}
+  ,                                       !- Upper Limit Value {BasedOnField A3}
+  Continuous,                             !- Numeric Type
+  velocity;                               !- Unit Type
+
+Schedule:Day:Interval,
+  Schedule Day 1,                         !- Name
+  OnOff,                                  !- Schedule Type Limits Name
+  No,                                     !- Interpolate to Timestep
+  24:00,                                  !- Time 1 {hh:mm}
+  0.18;                                   !- Value Until Time 1
+
+Schedule:Day:Interval,
+  Schedule Day 2,                         !- Name
+  OnOff,                                  !- Schedule Type Limits Name
+  No,                                     !- Interpolate to Timestep
+  24:00,                                  !- Time 1 {hh:mm}
+  0.2;                                    !- Value Until Time 1
+
+Schedule:Day:Interval,
+  Schedule Day 3,                         !- Name
+  OnOff,                                  !- Schedule Type Limits Name
+  No,                                     !- Interpolate to Timestep
+  07:00,                                  !- Time 1 {hh:mm}
+  1,                                      !- Value Until Time 1
+  20:00,                                  !- Time 2 {hh:mm}
+  0,                                      !- Value Until Time 2
+  24:00,                                  !- Time 3 {hh:mm}
+  1;                                      !- Value Until Time 3
+
+Schedule:Week:Daily,
+  0 Infiltacion D Week Rule - Jan1-Feb25, !- Name
+  Schedule Day 3,                         !- Sunday Schedule:Day Name
+  Schedule Day 3,                         !- Monday Schedule:Day Name
+  Schedule Day 3,                         !- Tuesday Schedule:Day Name
+  Schedule Day 3,                         !- Wednesday Schedule:Day Name
+  Schedule Day 3,                         !- Thursday Schedule:Day Name
+  Schedule Day 3,                         !- Friday Schedule:Day Name
+  Schedule Day 3,                         !- Saturday Schedule:Day Name
+  Schedule Day 2,                         !- Holiday Schedule:Day Name
+  Schedule Day 2,                         !- SummerDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- WinterDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- CustomDay1 Schedule:Day Name
+  Schedule Day 2;                         !- CustomDay2 Schedule:Day Name
+
+Schedule:Week:Daily,
+  0 Infiltacion D Week Rule - Feb26-Mar4, !- Name
+  Schedule Day 3,                         !- Sunday Schedule:Day Name
+  Schedule Day 3,                         !- Monday Schedule:Day Name
+  Schedule Day 3,                         !- Tuesday Schedule:Day Name
+  Schedule Day 2,                         !- Wednesday Schedule:Day Name
+  Schedule Day 2,                         !- Thursday Schedule:Day Name
+  Schedule Day 2,                         !- Friday Schedule:Day Name
+  Schedule Day 2,                         !- Saturday Schedule:Day Name
+  Schedule Day 2,                         !- Holiday Schedule:Day Name
+  Schedule Day 2,                         !- SummerDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- WinterDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- CustomDay1 Schedule:Day Name
+  Schedule Day 2;                         !- CustomDay2 Schedule:Day Name
+
+Schedule:Week:Daily,
+  0 Infiltacion D Week Rule - Mar5-Oct28, !- Name
+  Schedule Day 2,                         !- Sunday Schedule:Day Name
+  Schedule Day 2,                         !- Monday Schedule:Day Name
+  Schedule Day 2,                         !- Tuesday Schedule:Day Name
+  Schedule Day 2,                         !- Wednesday Schedule:Day Name
+  Schedule Day 2,                         !- Thursday Schedule:Day Name
+  Schedule Day 2,                         !- Friday Schedule:Day Name
+  Schedule Day 2,                         !- Saturday Schedule:Day Name
+  Schedule Day 2,                         !- Holiday Schedule:Day Name
+  Schedule Day 2,                         !- SummerDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- WinterDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- CustomDay1 Schedule:Day Name
+  Schedule Day 2;                         !- CustomDay2 Schedule:Day Name
+
+Schedule:Week:Daily,
+  0 Infiltacion D Week Rule - Oct29-Nov4, !- Name
+  Schedule Day 2,                         !- Sunday Schedule:Day Name
+  Schedule Day 2,                         !- Monday Schedule:Day Name
+  Schedule Day 2,                         !- Tuesday Schedule:Day Name
+  Schedule Day 3,                         !- Wednesday Schedule:Day Name
+  Schedule Day 3,                         !- Thursday Schedule:Day Name
+  Schedule Day 3,                         !- Friday Schedule:Day Name
+  Schedule Day 3,                         !- Saturday Schedule:Day Name
+  Schedule Day 2,                         !- Holiday Schedule:Day Name
+  Schedule Day 2,                         !- SummerDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- WinterDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- CustomDay1 Schedule:Day Name
+  Schedule Day 2;                         !- CustomDay2 Schedule:Day Name
+
+Schedule:Week:Daily,
+  0 Infiltacion D Week Rule - Nov5-Dec31, !- Name
+  Schedule Day 3,                         !- Sunday Schedule:Day Name
+  Schedule Day 3,                         !- Monday Schedule:Day Name
+  Schedule Day 3,                         !- Tuesday Schedule:Day Name
+  Schedule Day 3,                         !- Wednesday Schedule:Day Name
+  Schedule Day 3,                         !- Thursday Schedule:Day Name
+  Schedule Day 3,                         !- Friday Schedule:Day Name
+  Schedule Day 3,                         !- Saturday Schedule:Day Name
+  Schedule Day 2,                         !- Holiday Schedule:Day Name
+  Schedule Day 2,                         !- SummerDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- WinterDesignDay Schedule:Day Name
+  Schedule Day 2,                         !- CustomDay1 Schedule:Day Name
+  Schedule Day 2;                         !- CustomDay2 Schedule:Day Name
+
+Schedule:Year,
+  0 Infiltacion D,                        !- Name
+  OnOff,                                  !- Schedule Type Limits Name
+  0 Infiltacion D Week Rule - Jan1-Feb25, !- Schedule:Week Name 1
+  1,                                      !- Start Month 1
+  1,                                      !- Start Day 1
+  2,                                      !- End Month 1
+  25,                                     !- End Day 1
+  0 Infiltacion D Week Rule - Feb26-Mar4, !- Schedule:Week Name 2
+  2,                                      !- Start Month 2
+  26,                                     !- Start Day 2
+  3,                                      !- End Month 2
+  4,                                      !- End Day 2
+  0 Infiltacion D Week Rule - Mar5-Oct28, !- Schedule:Week Name 3
+  3,                                      !- Start Month 3
+  5,                                      !- Start Day 3
+  10,                                     !- End Month 3
+  28,                                     !- End Day 3
+  0 Infiltacion D Week Rule - Oct29-Nov4, !- Schedule:Week Name 4
+  10,                                     !- Start Month 4
+  29,                                     !- Start Day 4
+  11,                                     !- End Month 4
+  4,                                      !- End Day 4
+  0 Infiltacion D Week Rule - Nov5-Dec31, !- Schedule:Week Name 5
+  11,                                     !- Start Month 5
+  5,                                      !- Start Day 5
+  12,                                     !- End Month 5
+  31;                                     !- End Day 5
+
+Schedule:Week:Daily,
+  0 Infiltacion N Week Rule - Jan1-Dec31, !- Name
+  Schedule Day 1,                         !- Sunday Schedule:Day Name
+  Schedule Day 1,                         !- Monday Schedule:Day Name
+  Schedule Day 1,                         !- Tuesday Schedule:Day Name
+  Schedule Day 1,                         !- Wednesday Schedule:Day Name
+  Schedule Day 1,                         !- Thursday Schedule:Day Name
+  Schedule Day 1,                         !- Friday Schedule:Day Name
+  Schedule Day 1,                         !- Saturday Schedule:Day Name
+  Schedule Day 1,                         !- Holiday Schedule:Day Name
+  Schedule Day 1,                         !- SummerDesignDay Schedule:Day Name
+  Schedule Day 1,                         !- WinterDesignDay Schedule:Day Name
+  Schedule Day 1,                         !- CustomDay1 Schedule:Day Name
+  Schedule Day 1;                         !- CustomDay2 Schedule:Day Name
+
+Schedule:Year,
+  0 Infiltacion N,                        !- Name
+  OnOff,                                  !- Schedule Type Limits Name
+  0 Infiltacion N Week Rule - Jan1-Dec31, !- Schedule:Week Name 1
+  1,                                      !- Start Month 1
+  1,                                      !- Start Day 1
+  12,                                     !- End Month 1
+  31;                                     !- End Day 1
+
+OutdoorAir:Node,
+  Model Outdoor Air Node;                 !- Name
+
+OutputControl:ReportingTolerances,
+  0.2,                                    !- Tolerance for Time Heating Setpoint Not Met {deltaC}
+  0.2;                                    !- Tolerance for Time Cooling Setpoint Not Met {deltaC}
+
+OutputControl:ResilienceSummaries,
+  Simplified;                             !- Heat Index Algorithm
+
+Output:JSON,
+  TimeSeriesAndTabular,                   !- Option Type
+  No,                                     !- Output JSON
+  No,                                     !- Output CBOR
+  No;                                     !- Output MessagePack
+
+Output:Table:SummaryReports,
+  AllSummary;                             !- Report Name 1
+
+Site:Location,
+  Mendoza.Obs,                            !- Name
+  -32.88,                                 !- Latitude {deg}
+  -68.85,                                 !- Longitude {deg}
+  -3,                                     !- Time Zone {hr}
+  827,                                    !- Elevation {m}
+  No;                                     !- Keep Site Location Information
+
+Output:Variable,
+  *,                                      !- Key Value
+  Site Outdoor Air Drybulb Temperature,   !- Variable Name
+  Hourly;                                 !- Reporting Frequency
+
+Output:Variable,
+  *,                                      !- Key Value
+  Zone Air Temperature,                   !- Variable Name
+  Hourly;                                 !- Reporting Frequency
+
+OutputControl:Table:Style,
+  HTML;                                   !- Column Separator
+
+Output:VariableDictionary,
+  IDF,                                    !- Key Field
+  Unsorted;                               !- Sort Option
+
+Output:SQLite,
+  SimpleAndTabular;                       !- Option Type
+
+LifeCycleCost:NonrecurringCost,
+  Default Cost,                           !- Name
+  Construction,                           !- Category
+  0,                                      !- Cost
+  ServicePeriod;                          !- Start of Costs
+
